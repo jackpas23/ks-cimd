@@ -1,0 +1,10 @@
+{
+  "client_id": "https://jackpas23.github.io/ks-cimd/cimd3.json",
+  "client_name": "kirasec h1 SECURITY TEST 3",
+  "client_uri": "https://jackpas23.github.io/ks-cimd/",
+  "redirect_uris": ["https://jackpas23.github.io/ks-cimd/cb"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "read::mcp_alerts write::mcp_alerts read::mcp_portfolio"
+}
